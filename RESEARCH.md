@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round4/README.md) se refiere al intento de integrar las 361 piezas en la disección de 6.859. El diario conserva los intentos previos en orden cronológico.
+El [estado más reciente](local634/round6/README.md) se refiere al intento de integrar las 361 piezas en la disección de 6.859. El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
@@ -186,3 +186,15 @@ En las nueve primeras alturas con d = 0, el obstáculo era una racha de diez ari
 Para d = 0, una prolongación a la derecha más allá de 1520 es imposible por el argumento vertical. Para d = 19 la esquina exige un desplazamiento paralelo y excluye una prolongación a la derecha. Un [control local en las alturas 90 y 100](local634/round5/bottom.md) fuerza ocho aristas de 90 y ocho de 100. Se descartó la idea de que todas las traslaciones paralelas a menor altura tuvieran una partición alineada. En su lugar se comprueban las esquinas alrededor del extremo de la arista. La [inducción desde el lado izquierdo](local634/round5/corner.md) exige una novena arista de 90. El par de índice seis y longitud 90 sí está permitido en el cálculo de proyecciones. La corrección usa la arista de 100 obligatoria en uno de los dos rayos siguientes. También se verificaron las posibles subdivisiones de gamma.
 
 Se reproducen once controles mediante `python3 -B local634/round5/replay.py`. El muestreo determinista de la fórmula de pesos es experimental. La [guía del teorema](local634/round5/README.md) reúne la demostración para las 32 posiciones. El siguiente paso es estudiar las alturas no enteras sin presuponer la colocación del núcleo de 361 ni la existencia de las seis capas. El problema general y el número 6.859 siguen abiertos en este trabajo.
+
+Se publicó la [demostración por casos](https://github.com/mocca95/erdos-634-triangle-dissections/blob/7465006099efec5aafc63206418f1a5a16ff5ca9/local634/round5/README.md) tras la revisión adversarial y se contrastó el árbol publicado. El sitio recibió la ampliación de VBQ4YA con código WTHG6M y anunció su paso a la cola de evaluación. No se ha recibido un dictamen externo en este trabajo.
+
+## Sexta etapa · Todas las traslaciones reales
+
+Se ha eliminado la hipótesis de que la altura del trapecio sea entera. La [demostración](local634/round6/README.md) cubre el trapecio de seis capas con la base larga abajo y su reflejo por la simetría del objetivo. Admite cualquier partición del interior en piezas enteras. No se ha demostrado que esas capas sean necesarias alrededor de las 361 piezas.
+
+La exploración anterior con índices hasta 20 no justificaba truncar allí. El [cálculo simultáneo de los tres recorridos](local634/round6/positions.md) descarta índices superiores, hasta el límite teórico 440. Las 95.618 listas de pesos dan, tras imponer las tres coordenadas tangenciales, 269.432 listas con signos y 4.169 posiciones, de las que 4.088 tienen altura no entera. Las otras 81 están cubiertas por el resultado de la quinta etapa. Exigir una sola letra inferior deja 1.412. Al comprobar [tres consecutivas y los intervalos que generan](local634/round6/bank.md) quedan 40, veinte por cada orden de los ángulos. Invertir el orden intercambia numéricamente dos distancias, pero no conserva la posición de la pared vertical. Hacían falta argumentos separados.
+
+Se descartaron las veinte del [primer orden](local634/round6/uniform.md). En el orden inverso no se podía invocar directamente la protección de la pared. La [prolongación de la diagonal](local634/round6/reflected.md) y el área orientada descartan dieciséis. En los cuatro casos de altura 17,1 se acotó por separado el número de aristas de 100 sobre el tramo exterior y sobre el sobrante interior. La [última prueba](local634/round6/last.md) aprovecha la arista de 90 que precede a una diagonal y mantiene la obstrucción hasta nueve pasos. Un [control de sectores independiente](local634/round6/extra.md) cubre dos de esos cuatro casos. La revisión adversarial verificó el recuento extremo de 26, la orientación de ambos tramos y las hipótesis de la inducción. Se ha reproducido la aritmética con `python3 -B local634/round6/replay.py`.
+
+El obstáculo general es que no hay una implicación conocida desde una disección arbitraria hasta el trapecio excluido. El siguiente paso es estudiar las palabras que nacen necesariamente en los lados exteriores y explorar la alternativa de ángulo doble, en especial su trapecio de 1.881 piezas. Ambas vías permiten abandonar la hipótesis de las seis capas.

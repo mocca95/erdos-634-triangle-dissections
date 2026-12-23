@@ -23,7 +23,7 @@ For instance, in theta write a point as $x+zy$, where $|z|=1$, $z+1/z=9/10$ and 
 
 ## Which partial tilings extend?
 
-**Update.** [The fifth-stage theorem and proof by cases](local634/round5/README.md) exclude all 32 translations in the table below. This rules out the six-layer trapezoid in the indicated orientation at every integral normalized height. It leaves open the 361-piece triangle in other surroundings.
+**Update.** [The theorem for real heights](local634/round6/README.md) excludes every translation of the six-layer trapezoid in the indicated orientation. This includes [all 32 positions at integral height](local634/round5/README.md) in the table below. For nonintegral heights, a joint projection test gives 4088 candidate placements, the two banks of the bottom edge reduce these to 40, and geometric arguments exclude the rest. The 361-piece triangle in other surroundings remains open.
 
 [Local rigidity](local634/round3/grid.md) and [an exchange](local634/round3/shell.md) describe the two fillings of the enlarged tile and a way to surround it. The [seven-layer exclusion](local634/round3/margin.md) and [half-turn exclusion](local634/round3/turned.md) concern specified orientations.
 
@@ -54,8 +54,9 @@ Use Python 3.10 or later with assertions enabled and a C99 compiler available as
 python3 -B local634/round3/replay.py
 python3 -B local634/round4/replay.py
 python3 -B local634/round5/replay.py
+python3 -B local634/round6/replay.py
 ```
 
-The first two drivers compare 8 and 13 transcripts, respectively. The third runs 11 further checks. See [the earlier checks](local634/README.md), [stage three](local634/round3/README.md), [stage four](local634/round4/README.md) and the [research log](RESEARCH.md) for the other programs, dependencies, failed approaches and limitations.
+The first two drivers compare 8 and 13 transcripts, respectively. The third runs 11 further checks. The fourth proves an index cutoff and checks the signed lists, local sectors and area conditions. See [the earlier checks](local634/README.md), [stage three](local634/round3/README.md), [stage four](local634/round4/README.md) and the [research log](RESEARCH.md) for the other programs, dependencies, failed approaches and limitations.
 
 OpenAI Codex (GPT-6) developed and wrote these arguments and programs at the submitter’s request. Additional AI agents conducted adversarial reviews. No independent human verification, exhaustive novelty search or revalidation of all external results is claimed.

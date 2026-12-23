@@ -6,9 +6,9 @@ Tony Montero Canete · 23 December 2026
 
 ## Follow-up results on mixed orientations and 6859
 
-[Proof guide and table of remaining placements](RESULTS.md) · [Research log](RESEARCH.md)
+[Proof guide and table of excluded placements](RESULTS.md) · [Research log](RESEARCH.md)
 
-[All 32 remaining positions of the six-layer trapezoid at integral heights are excluded](local634/round5/README.md).
+[The six-layer trapezoid is excluded at every real height in the specified orientation](local634/round6/README.md), including [all 32 remaining integral-height positions](local634/round5/README.md).
 
 The follow-up gives a seven-direction lower bound for certain prime cubes, an exact test for projected vertex distances, local rigidity and conditional exclusions in the two candidate shapes for 6859. The proof guide also links the recurrences and their verification programs. These results leave 6859 open.
 
