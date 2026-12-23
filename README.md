@@ -8,6 +8,8 @@ Tony Montero Canete · 23 December 2026
 
 [Proof guide and table of remaining placements](RESULTS.md) · [Research log](RESEARCH.md)
 
+[All 32 remaining positions of the six-layer trapezoid at integral heights are excluded](local634/round5/README.md).
+
 The follow-up gives a seven-direction lower bound for certain prime cubes, an exact test for projected vertex distances, local rigidity and conditional exclusions in the two candidate shapes for 6859. The proof guide also links the recurrences and their verification programs. These results leave 6859 open.
 
 ## A uniform starting scale for a family of 120-degree tilings
