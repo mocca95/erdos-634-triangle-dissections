@@ -4,6 +4,10 @@ Tony Montero Canete · 23 December 2026
 
 [Problem 634](https://www.erdosproblems.com/634) asks which positive integers can occur as the number of congruent pieces in a dissection of some triangle into triangles. We allow reflections and T-junctions. **The general classification remains open.** These preprints are offered for external review.
 
+## Compulsory grids and T-junctions for prime cubes
+
+For any prime p congruent to 19 modulo 24, a dissection into p³ congruent triangles would have at least (9p²−26p+21)/4 interior T-junctions. It would contain three tile-disjoint triangular grids, each having at least (p−1)²/4 tiles. [Read the theorems, proofs and exact checks](local634/round7/README.md). At 6859 the two possible shapes require at least 705 and 694 T-junctions respectively.
+
 ## Follow-up results on mixed orientations and 6859
 
 [Proof guide and table of excluded placements](RESULTS.md) · [Research log](RESEARCH.md)

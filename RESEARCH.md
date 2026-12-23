@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round6/README.md) se refiere al intento de integrar las 361 piezas en la disección de 6.859. El diario conserva los intentos previos en orden cronológico.
+El [estado más reciente](local634/round7/README.md) incluye condiciones necesarias para cualquier disección en las dos familias de 6.859 y [la exclusión del trapecio de seis capas a cualquier altura real](local634/round6/README.md). El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
@@ -198,3 +198,21 @@ La exploración anterior con índices hasta 20 no justificaba truncar allí. El 
 Se descartaron las veinte del [primer orden](local634/round6/uniform.md). En el orden inverso no se podía invocar directamente la protección de la pared. La [prolongación de la diagonal](local634/round6/reflected.md) y el área orientada descartan dieciséis. En los cuatro casos de altura 17,1 se acotó por separado el número de aristas de 100 sobre el tramo exterior y sobre el sobrante interior. La [última prueba](local634/round6/last.md) aprovecha la arista de 90 que precede a una diagonal y mantiene la obstrucción hasta nueve pasos. Un [control de sectores independiente](local634/round6/extra.md) cubre dos de esos cuatro casos. La revisión adversarial verificó el recuento extremo de 26, la orientación de ambos tramos y las hipótesis de la inducción. Se ha reproducido la aritmética con `python3 -B local634/round6/replay.py`.
 
 El obstáculo general es que no hay una implicación conocida desde una disección arbitraria hasta el trapecio excluido. El siguiente paso es estudiar las palabras que nacen necesariamente en los lados exteriores y explorar la alternativa de ángulo doble, en especial su trapecio de 1.881 piezas. Ambas vías permiten abandonar la hipótesis de las seis capas.
+
+Se publicó [la sexta etapa](https://github.com/mocca95/erdos-634-triangle-dissections/blob/dd7f90c4bcadfe5a809ad3328a6432682b8b9117/local634/round6/README.md) y se comprobó la identidad del árbol remoto con el local.
+
+## Séptima etapa · Propiedades necesarias de cualquier disección de las dos formas
+
+Tras eliminar todas las posiciones de seis capas, cambiamos de estrategia. Las [cuadrículas obligatorias](local634/round7/grids.md) parten de los tres lados exteriores. Al elevar una fila, dos particiones pueden dejar de coincidir. Si se comparte un extremo, basta medir desde él. Si se pierden ambos o se invierte la orientación, se vuelve a contar la profundidad desde cero y disminuye la anchura disponible. No se puede extender la unicidad aritmética de los prefijos más allá de los umbrales de 9 o 10. Ahora seguimos la recta hasta la primera coincidencia efectiva de los dos bancos. Se obtienen tres cuadrículas sin piezas comunes de al menos 100 piezas en theta o 81 en ángulo doble.
+
+Una [primera cota de uniones en T](local634/round7/knots.md) cuenta las que aparecen en esos tres bloques. Un cálculo más fuerte usa [los signos de las aristas](local634/round7/junctions.md) en todas las direcciones. El número de uniones interiores distintas es al menos 705 en theta y 694 en ángulo doble. Con la reducción de Paliy, para cualquier primo p congruente con 19 módulo 24 se obtiene [la cota (9p²−26p+21)/4 para p³](local634/round7/relaxation.md). La revisión adversarial verificó el caso e = 2, en que b no siempre es el lado más corto, los cambios de sentido y las cuentas por cada signo.
+
+### Qué impide concluir
+
+Los [dos ejemplos aritméticos](local634/round7/counts.py) alcanzan las cotas 705 y 694 aun conservando ocho direcciones, signos, multiplicidades, longitudes y 9.736 emparejamientos completos en cada uno. Son contraejemplos a una deducción de imposibilidad sólo con esos datos. Falta imponer que las aristas de cada triángulo concurran en vértices compatibles y que todos los bloques se puedan colocar a la vez. No se conoce ninguna disección que realice esas cuentas.
+
+En theta, una [franja de hasta veinte triángulos](local634/round7/rail.md) queda fijada bajo las condiciones de contacto indicadas. Una letra anterior de tipo A₂ puede dejar un sector gamma, de modo que hubo que precisar la hipótesis. Cuando la anterior es B₁ y el primer lado opuesto mide 100, las dos coincidencias exactas de 90 y de 19 dejan de forzar la franja. Aún no se ha excluido el triángulo de 361 piezas en un entorno arbitrario.
+
+En la vía de ángulo doble queda [descartada toda palabra superior mixta](local634/round7/mixed.md) en el trapecio de 1.881 piezas. Si se usa este trapecio, el lado superior tiene diez aristas de 19. La [cadena horizontal](local634/round7/floor.md), el [análisis de la transición](local634/round7/transition.md), el [paralelogramo inclinado](local634/round7/tilt.md) y el [examen de la columna contigua](local634/round7/gap.md) obligan a que el cambio de sentido, tras orientar la figura por el ángulo alfa insertado, ocurra entre el quinto y el octavo paso. No basta que haya una arista vertical en X. El argumento necesita que la pieza inferior termine en beta. No hemos demostrado que los dos tramos verticales tengan que unirse. Al llegar a nueve lados de 19 se admite la partición 81 + 90 del mismo tramo. El trapecio es una vía suficiente para construir el objetivo. Excluirlo por completo tampoco descartaría las demás disposiciones.
+
+Las comprobaciones reproducibles están en `python3 -B local634/round7/replay.py`. Los barridos hasta e = 40 son pruebas de regresión. Las cotas generales se deducen de las demostraciones. El siguiente paso concreto es conservar simultáneamente el orden de los extremos de los bloques de particiones distintas y el ángulo del último triángulo en las líneas paralelas vecinas. En la vía del trapecio, el primer punto es X = D − 19 del último argumento, donde no se puede suponer la orientación de la pieza inferior. La clasificación general del #634 y la existencia para 6.859 siguen pendientes.
