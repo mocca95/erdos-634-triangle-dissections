@@ -4,7 +4,11 @@ Tony Montero Canete · 23 December 2026 · Follow-up on [Erdős problem 634](htt
 
 **Partial results for review.** The problem asks for all positive integers that occur as the number of congruent triangular pieces of some nondegenerate triangle. Reflections and partial edge matches are allowed. The linked proofs leave both the full classification and the existence question for 6859 open. This guide covers the work following the [first two papers](README.md). File paths retain the original research directory names.
 
-## Forced geometry for prime cubes
+## Latest results
+
+The [eighth-stage guide](local634/round8/README.md) links the [arithmetic decision intervals](local634/round8/arith/README.md), the [stronger junction theorem](local634/round8/theta/README.md), the [full exclusion of the 1881-piece trapezoid](local634/round8/trapezoid.md), the [path area test](local634/round8/paths.md) and a [conditional bound on repeated directions](local634/round8/short.md). The new necessary bound for prime cubes in the indicated progression is $(9p^2-22p+17)/4$. At 6859 the two separate bounds are 723 and 712. The trapezoid exclusion completes the earlier analysis of the mixed and all-short cases for the two standard upper stacks.
+
+## Earlier geometry for prime cubes
 
 For primes $p\equiv19\pmod{24}$ a dissection realizing $p^3$ would have at least $(9p^2-26p+21)/4$ distinct interior T-junctions and three tile-disjoint ordinary grids of at least $(p-1)^2/4$ tiles each. See the [proof guide](local634/round7/README.md), [grid theorems](local634/round7/grids.md), [junction count](local634/round7/junctions.md) and [prime-cube deduction](local634/round7/relaxation.md). At $6859$ the lower bounds are 705 in theta and 694 in double angle. The [examples](local634/round7/counts.py) saturate these bounds in the signed-count relaxation alone. The seventh stage also excludes the [mixed upper word of the 1881-piece trapezoid](local634/round7/mixed.md) in double angle and limits the [remaining all-short case](local634/round7/gap.md).
 
@@ -60,8 +64,9 @@ python3 -B local634/round4/replay.py
 python3 -B local634/round5/replay.py
 python3 -B local634/round6/replay.py
 python3 -B local634/round7/replay.py
+python3 -B local634/round8/replay.py
 ```
 
-The first two drivers compare 8 and 13 transcripts, respectively. The third runs 11 further checks. The fourth proves an index cutoff and checks the signed lists, local sectors and area conditions. The fifth checks the signed examples and local projection tests. See [the earlier checks](local634/README.md), [stage three](local634/round3/README.md), [stage four](local634/round4/README.md) and the [research log](RESEARCH.md) for the other programs, dependencies, failed approaches and limitations.
+The first two drivers compare 8 and 13 transcripts, respectively. The third runs 11 further checks. The fourth proves an index cutoff and checks the signed lists, local sectors and area conditions. The fifth checks the signed examples and local projection tests. The sixth additionally requires a C++17 compiler and verifies the new arithmetic and geometric calculations. See [the earlier checks](local634/README.md), [stage three](local634/round3/README.md), [stage four](local634/round4/README.md) and the [research log](RESEARCH.md) for the other programs, dependencies, failed approaches and limitations.
 
 OpenAI Codex (GPT-6) developed and wrote these arguments and programs at the submitter’s request. Additional AI agents conducted adversarial reviews. No independent human verification, exhaustive novelty search or revalidation of all external results is claimed.
