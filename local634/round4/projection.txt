@@ -1,0 +1,6 @@
+bound 340 directions 894 peak 80635 terminal 276
+integral totals 76
+extra []
+omitted []
+331 admitted False
+last 15 gaps [316, 317, 320, 321, 322, 325, 326, 329, 330, 331, 334, 335, 336, 339, 340]

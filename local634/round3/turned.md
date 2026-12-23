@@ -1,0 +1,42 @@
+# The seven-layer collar with the short side below
+
+Use $e=9,f=10,t=b=19$ and the physical coordinates of [the margin proof](margin.md). Thus $(x,y)$ represents $x+zy$, $z=\exp(i\delta)$, $w=1/z$. The target has vertices $(0,0),(3249,0),(0,3610)$ and we write $D=3249-x-0.9y$ for the gap from $YO$. All terminating decimals below are exact.
+
+**Proposition.** The half-turn of the seven-layer [collar](shell.md), with vertices in order
+$$
+ (d,h),\quad(d+1330,h),\quad C=(d+1691,h+1710),\quad(d,h+1710)
+$$
+cannot occur as a union of whole tiles in the target. We reduce to a single contact configuration at $d=h=0$, then use [the upper wall argument](topword.md) to exclude it. There are no restrictions on orientations of the other tiles. This and the [margin proof](margin.md) concern the two displayed directions of the collar and their mirror images under symmetry of the target.
+
+Again $d+D(C)+0.9h=19$. For $h>0$ the lower edge requires $h\ge17.1$ exactly as in the margin proof, and the same vertex gap and integrality argument gives a contradiction. Let $h=0$. The left endpoint of the base interval is a true vertex, so $0\le d\le19$ is a sum of side lengths. If $d=19$ the corner $C$ lies on $YO$. The right gap, with vertices $(1349,0),C,Y$, is a separate triangle with sides $1900,1900,1710$. The [theta base bound](anchor.md) excludes this scale-ten triangle. We now study $d=h=0$.
+
+## Cuts to the opposite side
+
+Fill the collar by its ordinary grid. At $C=(1691,1710)$ it supplies the sector $\alpha$ from $-1$ to $w^2$. The horizontal top edge from $(0,1710)$ to $C$ is entirely on tile edges. Continuing it by a length 19 reaches $T=(1710,1710)$ on $YO$. If this continuation also follows tile edges, the upper triangle of scale ten is impossible as before. Denote this upper triangle by $K$.
+
+We use two other observations about cuts. A simple cut along tile edges, including any subintervals of edges, partitions the target into unions of whole tiles because no tile interior crosses it.
+
+1. If a length-100 edge from $C$ runs in direction $-w^{-2}$ it reaches $P=(1791,1620)$ on $YO$. Suppose no tile edge straddles $C$ along this line. Both banks on $CP$ then consist of whole edges, since $P$ is exterior. The only representation of 100 by $19,90,100$ is 100 itself. The region above the cut through $C,P$ is $K$ together with the triangle $CTP$. At $P$ its angle is $\beta$, forcing a single corner. As $PC$ is its side of length 100, the other edge along $YO$ has length 90, exactly $PT$. Removing this forced triangle would tile $K$.
+2. Suppose an edge of length 90 parallel to $YO$ straddles $C$. Its incident tile lies on the side toward $YO$ if it supplies the flat sector from $w$ to $-w$. The vertex opposite that edge is on $YO$ since the normalized altitude is 19. Let $R$ be the endpoint of the edge joined to that vertex by a length-19 side. The two endpoints have integral offsets from $C$ along the line. Indeed on a maximal straight segment of tile edges both banks partition the segment into whole edges from a common end, and $C$ is a breakpoint of one bank. Thus $R=C+kw$, $k$ a nonzero integer with $|k|<90$. The direction of that short edge from $R$ must be $1$ or $-w^2$ by the two possible angles to the axis. The latter would change $y$ by $17.1$, impossible since the endpoint on $YO$ has integral $y$. Thus the cut through $C,R,R+19$ follows tile edges.
+
+   The upper polygon differs from $K$ by adding or subtracting a parallelogram of sides $19,|k|$ in directions $1,w$. Its area in tile units is $1900\pm2|k|/90$. This must be an **even** integer. To see the parity, give every directed edge of length $n$ on ray $s w^j$ the weight $s(-1)^j n$, where $s=\pm1$. Exponents are unique by irrationality of $\delta/\pi$. The weight is additive on subdivisions and cancels across interfaces. By the [two oriented tile lists](../current.md), each triangle contributes $\pm(100-90+19)=\pm29$ (the other hand contributes the negative). The parallelogram has weight zero. The counterclockwise sides of $K$ are $1710,-1900w,-1900z$, of total weight $5510=190\cdot29$. Hence the number of tiles above the cut has parity $190\bmod 2$. This contradicts $0<2|k|/90<2$.
+
+## Two small-gap tests
+
+A segment of tile edges parallel to $YO$ at $0<D<19$ forces $D=17.1$. A tile facing the side along such a segment requires normalized altitude $90,19$ or $17.1$, so only the last is possible. Its opposite vertex would be at a gap strictly less than $1.9$, whereas a positive gap is at least $3.61$ by [the vertex gap bound](margin.md). The only remaining possibility $D=17.1$ with the opposite vertex on $YO$ must therefore be retained in this test.
+
+If a true corner with a ray of exponent $-5\le j\le6$ has gap $3.61<D\le4.30$, all rays of its fan have exponents between $-17$ and $18$. Indeed the full fan uses at most six $\alpha$ turns and four $\beta$ turns when $\gamma=2\alpha+\beta$ and a flat angle is included as needed. Its net exponent changes along subwords are between $-12$ and $12$. With the notation $r_j$ of [the gap recurrence](offset.md), the exact finite check in [turned.py](turned.py) shows that the nonzero possible drops $n|r_j|$ are greater than $4.30-3.61$, and none lies in $(3.61,4.30]$. Thus a ray cannot decrease the gap. This would require a parallel edge in this strip by the half-plane argument of the gap recurrence. Such a corner is impossible.
+
+## Exhausting the fans
+
+Use the sector table in [the gap recurrence](offset.md). Enumerate all remaining sectors starting at $w^2$ with pair $(5,4)$, allowing one flat. The [verifier](turned.py) tries both hands independently and rejects a true ray with gap drop exceeding $19$ or strictly between $19-3.61$ and $19$. These tests only enlarge the set of allowable fans. The following are the results.
+
+* The only possible direct wall contacts are $19$ on $1,-w^2$ or $100$ on $w^4,-w^{-2}$. The first is the horizontal cut to $T$. The second and third give nonintegral $y$ on the side (changes $17.1,107.1$). The last is the cut to $P$ above once a straddling edge on its line is excluded.
+* In the absence of such a direct contact, every remaining word contains a flat. Writing its first ray as $s w^j$, the only possibilities are $(1,6),(1,-4),(1,1),(-1,4),(-1,-2)$. In the first two cases a true ray of exponent $6$ or $-4$ gives a drop of $14.7041$, leaving gap $4.2959$. The second small-gap test excludes it.
+* For a flat $(-1,4)$ or $(-1,-2)$ consider the actual straddling tile. Starting at the endpoint $C-k s w^j$, $1\le k<n$ integral, its first ray is $s w^j$ with side length $n$. The integer offsets follow from whole banks as above. Try all three angles and both hands there, and compute the three vertex gaps. Reject negative gaps or gaps strictly between zero and $3.61$. Reject an equal pair of gaps strictly between zero and $19$, except $17.1$, using the parallel-edge test. Finally reject a vertex with gap in $(3.61,4.30]$ using the checked incident exponent. The same test applies to a flat $(1,1)$. For the line through $CP$ the flat $(-1,-2)$ is the only possible straddler in the enumerated fans.
+
+## The remaining bank
+
+The [exact output](turned.txt) leaves length 90 for $(1,1)$, already excluded by the parity cut. For each of the other two flats it leaves just two straddlers, both ending at distance 10 from $C$ in the direction toward $YO$. In both cases the gap decrease per unit in this direction is $0.19$. Thus the maximal straight segment in this direction ends at distance at most 100. Its length from $C$ must belong both to $S=\langle 19,90,100\rangle$ and to $10+S$, by the two whole banks. The only possible distance is 100. This immediately excludes $(-1,4)$ since the endpoint would have nonintegral $y$ on $YO$.
+
+Consequently $CP$ is forced, with one whole edge of length 100 below, and above it an edge straddling $C$ ending at $U=C-10z^2=(1701,1701)$, followed by a whole length-90 edge to $P$. The straddler has its third vertex on the parallel line $D=17.1$ through $U$, and its length on $CP$ extended is either 90 or 100. At $P$ the forced $\beta$ now has the 90 side along $PU$ and the 100 side along $YO$, ending ten units beyond $T$. Thus one cannot apply the simple removal of $CTP$ used above. The [upper wall argument](topword.md) rules out this final configuration. Its length $1691$ requires at least nine sides of length 100, but allows at most eight. This proves the proposition.

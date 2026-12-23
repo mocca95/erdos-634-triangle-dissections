@@ -1,0 +1,10 @@
+admissible tenths through 233 191
+possible integral h by sum [0, 19, 38, 57, 76, 81, 90, 95, 100, 114, 133, 152, 171, 190]
+height 19 surviving tuples 4 d 0 19 38, r 0
+height 38 surviving tuples 10 d 0 19 38, r 0
+height 57 surviving tuples 16 d 0 19 38, r 0
+height 76 surviving tuples 22 d 0 19 38, r 0
+height 95 surviving tuples 28 d 0 19 38, r 0
+height 114 surviving tuples 34 d 0 19 38, r 0
+height 133 surviving tuples 40 d 0 19 38, r 0
+height 152 surviving tuples 46 d 0 19 38, r 0

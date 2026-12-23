@@ -1,0 +1,2 @@
+e=9 {'projections': 51, 'predecessors': 18176, 'forbidden_depths': 11, 'interlocks': 442}
+e=3..24 {'projections': 2827, 'predecessors': 11489225, 'forbidden_depths': 341, 'interlocks': 95403}

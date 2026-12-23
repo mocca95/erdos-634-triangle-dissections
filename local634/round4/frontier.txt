@@ -1,0 +1,2 @@
+both patches checked 2886 remainder 3973
+trial chain signed count 2204 weight 5510

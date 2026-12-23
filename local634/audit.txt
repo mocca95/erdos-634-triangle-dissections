@@ -1,0 +1,10 @@
+6859 [('double', 9, 10, 19), ('theta', 9, 10, 19)]
+54872 [('double', 17, 21, 19), ('theta', 17, 21, 19)]
+minimum initial states at N=6859, per row, decimal digits 3273
+N 48000 refined successful states >= 252
+N 1200000 refined successful states >= 126410606437752
+N 4800000 refined successful states >= 100891344545564193334812497256
+f=10, spans [Fraction(820, 1), Fraction(900, 1), Fraction(900, 1), Fraction(1000, 1)]
+2W lower bound 182 upper bounds 141911/801 7201/40
+Leaf height and width bounds checked for e=8..10000
+Both 470-unit banks have no common internal cuts and phase offset -1.

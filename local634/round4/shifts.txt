@@ -1,0 +1,2 @@
+strict sequences, each also checked with signed shifts 1020
+formal example, area weight moment 1938 5510 1520

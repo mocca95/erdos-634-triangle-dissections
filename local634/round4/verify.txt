@@ -1,0 +1,6 @@
+u 9 v 10 M 791 K 1498 peak 215140 span 45662 terminal 2062 totals 436
+generators 19 81 90 511 520 573 582 591
+conductor 573
+u 10 v 9 M 791 K 1165 peak 1661141 span 301821 terminal 172313 totals 526
+generators 19 81 90 282 303 310 331 349 355 364 392
+conductor 436

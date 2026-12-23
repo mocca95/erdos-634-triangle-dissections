@@ -1,0 +1,10 @@
+interior 1 1 offset 17 5 filled 1302 complement 5557
+core minima 423 450 521 forbidden integers [521]
+trapezoid minima 323 450 431 forbidden integers [431]
+rectangle minima 304 360 331 forbidden integers [331, 350, 369, 388, 407, 412, 426, 431, 445, 464, 483, 502, 521]
+grid and exchange minima 304 360 331 forbidden integers [331, 350, 369, 388, 407, 412, 426, 431, 445, 464, 483, 502, 521]
+interior 1 1 offset 6 5 filled 1302 complement 5557
+core minima 214 450 730 forbidden integers []
+trapezoid minima 114 450 640 forbidden integers []
+rectangle minima 95 360 540 forbidden integers []
+grid and exchange minima 95 360 540 forbidden integers []

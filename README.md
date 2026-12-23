@@ -4,6 +4,12 @@ Tony Montero Canete · 23 December 2026
 
 [Problem 634](https://www.erdosproblems.com/634) asks which positive integers can occur as the number of congruent pieces in a dissection of some triangle into triangles. We allow reflections and T-junctions. **The general classification remains open.** These preprints are offered for external review.
 
+## Follow-up results on mixed orientations and 6859
+
+[Proof guide and table of remaining placements](RESULTS.md) · [Research log](RESEARCH.md)
+
+The follow-up gives a seven-direction lower bound for certain prime cubes, an exact test for projected vertex distances, local rigidity and conditional exclusions in the two candidate shapes for 6859. The proof guide also links the recurrences and their verification programs. These results leave 6859 open.
+
 ## A uniform starting scale for a family of 120-degree tilings
 
 [Read the proof](f1.md) · [PDF with diagrams](output/pdf/f1.pdf)
@@ -26,7 +32,7 @@ The deduction uses a second factorization of 8r in Arifuddin’s construction. I
 
 ## Reproduce the checks
 
-Use Python 3.10 or later in this directory. The mathematical checks require only the standard library. No downloaded data are needed.
+Use Python 3.10 or later in this directory. The checks for the first two papers require only the standard library. The follow-up also uses a C99 compiler. No downloaded data are needed.
 
 ```sh
 python3 -B -O f1_theorem.py

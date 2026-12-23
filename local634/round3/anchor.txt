@@ -1,0 +1,6 @@
+anchor 1 1 offset 7 0 filled, gaps [3420, 1539, 1900] total 6859
+anchor 7 7 offset 1 0 filled, gaps [3420, 1539, 1900] total 6859
+interior 1 1 offset 8 2 filled 2982 complement 3877
+interior 1 1 offset 17 5 filled 1302 complement 5557
+minimum normalized gaps (304, 360, 331)
+base words by counts 16 max b count 71

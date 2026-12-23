@@ -1,0 +1,8 @@
+cutoff 1 coefficient vectors 1
+cutoff 2 coefficient vectors 14
+cutoff 3 coefficient vectors 531
+cutoff 6 coefficient vectors 4361
+cutoff 12 coefficient vectors 8798
+cutoff 17 coefficient vectors 67718
+cutoff 20 coefficient vectors 95618
+relaxed fractional example: 100d 100h 100D 361 1710 19000
