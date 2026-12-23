@@ -1,0 +1,8 @@
+Nine product rows with parameters up to 500 give R = [7, 11, 23]
+1226 prime splits checked and 308 positive W representations through 10000
+6553 powerful integers through 10000000 with theorem candidates [6859, 54872, 79507, 300763, 636056, 1643032, 2406104, 2685619, 4330747, 4574296, 9393931, 9800344]
+r = 7 t = 26 verified 9464 tiles
+r = 7 t = 28 verified 10976 tiles
+r = 9 t = 30 verified 16200 tiles
+r = 19 t = 62 verified 146072 tiles
+Rejected duplicate replacing a different tile with the same area

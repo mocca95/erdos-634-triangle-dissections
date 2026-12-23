@@ -1,0 +1,48 @@
+# Partial results on Erdős problem 634
+
+Tony Montero Canete · 23 December 2026
+
+[Problem 634](https://www.erdosproblems.com/634) asks which positive integers can occur as the number of congruent pieces in a dissection of some triangle into triangles. We allow reflections and T-junctions. **The general classification remains open.** These preprints are offered for external review.
+
+## A uniform starting scale for a family of 120-degree tilings
+
+[Read the proof](f1.md) · [PDF with diagrams](output/pdf/f1.pdf)
+
+For positive integers a < b with c² = a²+ab+b² an integer square, we give an explicit dissection for every integer s ≥ 1+⌈b/(2a)⌉. Its target has sides sab, sbc, sb(a+b). The tiles have sides a,b,c. The resulting counts, including two standard attachments, are
+
+> s² b(a+b),  s² b(a+2b),  s²(a+b)(a+2b).
+
+The main step is a construction at the first stated scale. Two grid orientations in the same parallelogram remove an alignment constraint. The construction was developed from Bonfioli’s finite witnesses. The formula is a sufficient bound. We claim neither minimality nor priority for particular numerical examples.
+
+![The 160-piece and 480-piece examples, showing the regions and their grids](f1.svg)
+
+## Powerful integers in the triangle dissection problem
+
+[Read the proof](paper.md) · [PDF](output/pdf/powerful.pdf)
+
+Every integer in which all prime divisors occur at least twice is attainable, with two families of possible exceptions. With p prime these are p³ for p ≡ 19 modulo 24, and (2p)³ for p ≥ 19 congruent to 3 modulo 8. For each such integer only two specified geometric tests remain. In particular every powerful noncube occurs. Neither 19³ nor 38³ is decided here.
+
+The deduction uses a second factorization of 8r in Arifuddin’s construction. It gives 2r·t² for every odd r ≥ 7 and even t ≥ 2r+4+4⌈(r−2)/4⌉. Section 6 also gives exact criteria for 2·3ᵏ·pʲ for primes in two congruence classes. Paliy’s reduction, Bonfioli’s geometric restrictions and the other external inputs are listed in the paper. Some are recent manuscripts or computer-assisted results. We did not rebuild the external Lean developments.
+
+## Reproduce the checks
+
+Use Python 3.10 or later in this directory. The mathematical checks require only the standard library. No downloaded data are needed.
+
+```sh
+python3 -B -O f1_theorem.py
+python3 -B -O verify_f1.py
+python3 -B -O check.py
+python3 -B f1_diagram.py
+```
+
+* [f1_theorem.py](f1_theorem.py) uses a separating-axis test, containment and exact areas for the convex regions of 2,289 parameter triples. It also checks each tile in two small examples. See [output](f1_checks.txt).
+* [verify_f1.py](verify_f1.py) independently verifies oriented boundaries, the extension and the two attachments on 2,522 cases. See [output](boundary_checks.txt).
+* [check.py](check.py) runs finite arithmetic regressions, including both splits of 8p, and checks four complete tilings. The coverage test for powerful numbers uses the cited results as inputs. Its residual list is a list of candidates under the theorem. See [output](checks.txt).
+* [strips.py](strips.py) generates and checks the tilings in the even-scale bound. For instance, `python3 strips.py 7 26` checks 9,464 tiles. Append `--export` to print the target and then every tile as JSON lines. The module docstring specifies the metric.
+* [render.py](render.py) rebuilds the two PDFs with `python3 render.py` using ReportLab 4.4.10, DejaVu Sans and DejaVu Serif. Set `DEJAVU_DIR` to the folder containing the TTF files if necessary.
+
+The boundary checks orient all pieces positively and subtract the target. Each directed edge contributes opposite events at its two endpoints keyed by its unoriented primitive direction. An endpoint together with that direction determines its supporting line. Zero events everywhere imply zero net multiplicity on each open subsegment between consecutive endpoints. This permits T-junctions. Winding numbers then give multiplicity one inside and zero outside away from all edges. Overlap of interiors would persist away from the edges. Closure gives coverage. The tests also include deliberately damaged partitions.
+
+These computations are finite checks. The universal claims rest on the arguments in the two manuscripts. The [research log in Spanish](RESEARCH.md) records failed approaches, references and concrete open cases.
+
+OpenAI Codex (GPT-6) developed and wrote these results at the submitter’s request, with internal adversarial checks by additional AI agents. No independent human review or exhaustive priority search is claimed.

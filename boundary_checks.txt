@@ -1,0 +1,4 @@
+2501 integral triples with 0 < a < b <= 2200
+2522 passed, 1777 positive z, 745 negative z
+Maximum k tested 7499999999999999999999999999999999999999
+Rejected duplicate piece

@@ -1,0 +1,9 @@
+(3, 5, 7) 160 full
+(7, 8, 13) 480 full
+(11, 24, 31) 7560 regions
+(32, 45, 67) 13860 regions
+(16, 39, 49) 19305 regions
+(55, 57, 97) 25536 regions
+(104, 105, 181) 87780 regions
+2289 distinct triples, signs of z [(-1, 471), (1, 1818)]
+Rejected a shifted piece
