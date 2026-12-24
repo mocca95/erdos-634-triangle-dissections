@@ -1,12 +1,18 @@
 # Congruent triangle dissections after the first two papers
 
-Tony Montero Canete · 23 December 2026 · Follow-up on [Erdős problem 634](https://erdosproblemaday.com/problem/634)
+Tony Montero Canete · 24 December 2026 · Follow-up on [Erdős problem 634](https://erdosproblemaday.com/problem/634)
 
 **Partial results for review.** The problem asks for all positive integers that occur as the number of congruent triangular pieces of some nondegenerate triangle. Reflections and partial edge matches are allowed. The linked proofs leave both the full classification and the existence question for 6859 open. This guide covers the work following the [first two papers](README.md). File paths retain the original research directory names.
 
 ## Latest results
 
-The [eighth-stage guide](local634/round8/README.md) links the [arithmetic decision intervals](local634/round8/arith/README.md), the [stronger junction theorem](local634/round8/theta/README.md), the [full exclusion of the 1881-piece trapezoid](local634/round8/trapezoid.md), the [path area test](local634/round8/paths.md) and a [conditional bound on repeated directions](local634/round8/short.md). The new necessary bound for prime cubes in the indicated progression is $(9p^2-22p+17)/4$. At 6859 the two separate bounds are 723 and 712. The trapezoid exclusion completes the earlier analysis of the mixed and all-short cases for the two standard upper stacks.
+The [ninth-stage guide](local634/round9/README.md) gives a [direct F3 construction](local634/round9/arith/README.md) covering every integral scale at least two and extending the unit bound to about $8v^2$. The [unit bound is sharp for the stated profiles](local634/round9/arith/limit.md). [An infinite sequence of counts](local634/round9/arith/counts.md) has unique primitive parameters under the cited reductions.
+
+At 6859 the [double-angle](local634/round9/extreme/README.md) and [theta](local634/round9/extreme/theta.md) arguments exclude all configurations in which every owner meets the root, without a bound on returns to a direction. A realization would require [a mixed parent with unequal even and odd transfers](local634/round9/tree/transfer.md) and [at least 789 interior T-junctions in theta or 766 in double angle](local634/round9/consequences.md).
+
+## Previous results
+
+The [eighth-stage guide](local634/round8/README.md) links the [arithmetic decision intervals](local634/round8/arith/README.md), the [stronger junction theorem](local634/round8/theta/README.md), the [full exclusion of the 1881-piece trapezoid](local634/round8/trapezoid.md), the [path area test](local634/round8/paths.md) and a [conditional bound on repeated directions](local634/round8/short.md). The necessary bound for prime cubes in the indicated progression is $(9p^2-22p+17)/4$. The separate bounds of 723 and 712 at 6859 are superseded above. The trapezoid exclusion completes the earlier analysis of the mixed and all-short cases for the two standard upper stacks.
 
 ## Earlier geometry for prime cubes
 

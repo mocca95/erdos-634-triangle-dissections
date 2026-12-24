@@ -1,14 +1,20 @@
 # Partial results on Erdős problem 634
 
-Tony Montero Canete · 23 December 2026
+Tony Montero Canete · 24 December 2026
 
 [Problem 634](https://www.erdosproblems.com/634) asks which positive integers can occur as the number of congruent pieces in a dissection of some triangle into triangles. We allow reflections and T-junctions. **The general classification remains open.** These preprints are offered for external review.
 
 ## Latest results
 
-[Read the new proofs and reproducible checks](local634/round8/README.md). The [arithmetic paper](local634/round8/arith/README.md) gives a sharp asymptotic minimum and exact membership tests in parts of the class 6 modulo 8. The [1881-piece trapezoid](local634/round8/trapezoid.md) in a proposed construction of 6859 is impossible.
+The [ninth-stage guide](local634/round9/README.md) gives a [direct F3 construction](local634/round9/arith/README.md) covering every integral scale at least two and extending the unit bound to about $8v^2$. The [unit bound is sharp for the stated profiles](local634/round9/arith/limit.md). [An infinite sequence of counts](local634/round9/arith/counts.md) has unique primitive parameters under the cited reductions.
 
-For any prime p congruent to 19 modulo 24, a dissection into p³ congruent triangles would have at least [(9p²−22p+17)/4 interior T-junctions](local634/round8/theta/README.md). It would contain [three tile-disjoint triangular grids](local634/round7/grids.md), each having at least (p−1)²/4 tiles. At 6859 the two possible shapes require at least 723 and 712 T-junctions respectively.
+At 6859 the [double-angle](local634/round9/extreme/README.md) and [theta](local634/round9/extreme/theta.md) arguments exclude all configurations in which every owner meets the root, without a bound on returns to a direction. A realization would require [a mixed parent with unequal even and odd transfers](local634/round9/tree/transfer.md) and [at least 789 interior T-junctions in theta or 766 in double angle](local634/round9/consequences.md).
+
+## Previous results
+
+[Read the eighth-stage proofs and checks](local634/round8/README.md). The [arithmetic paper](local634/round8/arith/README.md) gives a sharp asymptotic minimum and exact membership tests in parts of the class 6 modulo 8. The [1881-piece trapezoid](local634/round8/trapezoid.md) in a proposed construction of 6859 is impossible.
+
+For any prime p congruent to 19 modulo 24, a dissection into p³ congruent triangles would have at least [(9p²−22p+17)/4 interior T-junctions](local634/round8/theta/README.md). It would contain [three tile-disjoint triangular grids](local634/round7/grids.md), each having at least (p−1)²/4 tiles. The earlier bounds of 723 and 712 at 6859 are superseded above.
 
 ## Follow-up results on mixed orientations and 6859
 

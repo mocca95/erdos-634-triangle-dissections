@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round7/README.md) incluye condiciones necesarias para cualquier disección en las dos familias de 6.859 y [la exclusión del trapecio de seis capas a cualquier altura real](local634/round6/README.md). El diario conserva los intentos previos en orden cronológico.
+El [estado más reciente](local634/round9/README.md) reúne la construcción directa para F3, las restricciones sobre el árbol de componentes para 6.859 y las comprobaciones reproducibles. El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
@@ -244,3 +244,31 @@ Se repitieron las comprobaciones con `python3 -B local634/round8/replay.py`. Los
 ### Publicación y acuse de recepción
 
 Se comprobó que la [versión enviada de la octava etapa](https://github.com/mocca95/erdos-634-triangle-dissections/blob/926f520d1c65f35448bd8f1e06bc328e7f62b4bd/local634/round8/README.md) era pública y tenía el mismo árbol de archivos que la copia local. Se enviaron la guía y cuatro enlaces directos a los nuevos argumentos con la firma de Tony Montero Canete y la declaración de uso de IA, solicitando vincularlos a SKD6EX y J3XU65. Se verificó la autorización de publicación antes del envío. Erdős Problem a Day confirmó la entrada en cola del #634 con el código **DG4DUN**. El [enlace indicado por el sitio](https://erdosproblemaday.com/submission/dg4dun) está condicionado a que se publique la revisión. No hay un dictamen nuevo confirmado.
+
+## Novena etapa · 24 de diciembre de 2026 UTC
+
+En la [ficha del #634](https://erdosproblemaday.com/problem/634) no encontramos un avance posterior que resolviera los casos compuestos. El [dictamen sobre la primera aportación](https://erdosproblemaday.com/submission/skd6ex) y la [nota sobre el caso primo](https://erdosproblemaday.com/submission/7w52n5) se distinguen de los acuses anteriores. El objetivo sigue siendo clasificar todos los enteros, con las dos formas posibles para 6.859 como caso de prueba.
+
+### Geometría
+
+El intento de enumerar huecos colineales y ordenar las visitas a cada recta acumulaba demasiadas posibilidades. El caso de cinco índices dejó de ser la mejor vía. La estrategia que funcionó fue cortar en el índice extremo. En [ángulo doble](local634/round9/extreme/README.md) una franja queda forzada a ser un trapecio de 361 piezas en la escala indicada, bajo la hipótesis de que todas las componentes incidan en la raíz. La ordenación angular acota el área disponible por encima. Los dos perfiles que exceden el área requerida en 27 unidades fallan por paridad. La región contigua fuerza recuentos incompatibles por recta.
+
+En [theta](local634/round9/extreme/theta.md) el mismo argumento de aislamiento falla porque hay otra mano en la recta del último tramo. Se recorta la región entre los dos recorridos. Al cerrar dos colas con una separación entera se obtiene un polinomio divisible por 10 + 9X + 10X². Si el coeficiente lineal es múltiplo de diez, el término constante ha de ser múltiplo de cien. El inventario restante lo impide. Así se elimina la restricción anterior sobre el número de retornos en ambas familias.
+
+La [cota local en el último enlace](local634/round9/tree/README.md) es de 42 aristas cortas negativas en theta o 36 en ángulo doble, contando sólo bloques con aristas largas. La [combinación de las pruebas](local634/round9/consequences.md) eleva las cotas incondicionales de uniones interiores en T a 789 y 766, respectivamente. Distinguir etiqueta completa y fase escalar es esencial.
+
+### Segundo intento y bloqueo
+
+La [identidad de transferencia](local634/round9/tree/transfer.md) conserva por separado los signos en los índices pares e impares. Algún enlace fuera de la raíz necesita una componente madre con varios índices y una diferencia no nula divisible por 19. El ejemplo de 38 piezas ya conocido alcanza la desigualdad reforzada con igualdad. Se ha descartado geométricamente aquella disposición concreta, pero las identidades no obligan a que todos los enlaces tengan esa forma. Una componente terminal en una fase distinta de cero contiene pares en fase escalar cero. Por eso se pierde la orientación uniforme de los tres caminos. No se puede extender el resultado de la raíz sustituyendo las etiquetas completas por las fases.
+
+El siguiente paso concreto es conservar las posiciones de los tramos positivos y negativos del mismo enlace además de sus cantidades. Para M menor que 19, la transferencia exige signos opuestos entre paridades. Conviene empezar por la forma y el orden de los bancos de las componentes terminales de 76 piezas, verificando si se pueden colocar las aristas de la madre a ambos lados de los tramos. La existencia de una disección de 6.859 piezas sigue abierta.
+
+### Construcción independiente y límite de la estrategia
+
+La [escalera directa para F3](local634/round9/arith/README.md) corta conjuntamente la región adjunta y la parte inferior de la escalera. Combinada con las construcciones citadas de Paliy cubre toda escala entera de dos en adelante y amplía el intervalo unitario hasta aproximadamente 8v². El [recuento de una subfamilia](local634/round9/arith/counts.md) determina su equivalente asintótico y la unicidad de los datos primitivos. En el caso 58.254, la pareja F3 restante tiene u = 19 y v = 1. La [cota óptima de los perfiles](local634/round9/arith/limit.md) da 7. Aun permitiendo avances nulos y puentes con signo no se llega a ese ejemplo. Quedan fuera del argumento otras geometrías que no admitan la sucesión de anclajes de la escalera.
+
+### Verificación
+
+Se ejecutó `python3 -B local634/round9/replay.py`. Las comparaciones exactas de direcciones y áreas incluyen 1.580 listas por familia y forman parte de las demostraciones geométricas. El cálculo independiente de la cota anterior a la exclusión de la raíz recorrió 957.440 perfiles por familia. Para F3, 53.401 perfiles unitarios, 325 dobles, 104 ejemplos de la subfamilia de primos y diez verificaciones de geometría con aritmética exacta sirven como controles. La demostración general es algebraica.
+
+Agentes de IA realizaron revisiones adversariales separadas. Se precisaron el orden de los contactos, la base ampliada para la prueba de área, el caso de 19 índices y la cancelación en los bloques cortos que cruzan el corte. También se reforzaron el signo de la transferencia y el límite de la escalera. No consta una revisión humana independiente. Los antecedentes y enlaces a los trabajos empleados figuran en las notas de cada resultado.
