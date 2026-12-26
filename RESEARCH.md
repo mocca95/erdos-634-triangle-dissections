@@ -372,3 +372,7 @@ La clasificación general sigue abierta. En 6.859 la desigualdad que fuerza satu
 ### Publicación y entrega
 
 El 26 de diciembre de 2026 se publicó la [versión revisada de las etapas 10, 11 y 12](https://github.com/mocca95/erdos-634-triangle-dissections/blob/e8121c913183da856300728b16c82475945b83a0/local634/round12/README.md). GitHub confirmó la visibilidad pública y la coincidencia del identificador del árbol de archivos. Se intentó la entrega conjunta en Erdős Problem a Day como resultado parcial, firmada por Tony Montero Canete, con ocho enlaces permanentes, la corrección de AERPFQ y la declaración de uso de IA. Se marcó y verificó antes del envío la autorización para publicar. El sitio rechazó la entrega por el cupo diario, sin acuse. Se repusieron los datos y se volvió a verificar la casilla. Queda pendiente un único reintento conjunto tras comprobar que no haya una recepción previa.
+
+### Acuse de las etapas 10 a 12
+
+El 26 de diciembre de 2026 se volvió a comprobar la ficha, sin recepción visible de las etapas pendientes. Se verificaron el nombre, el correo y el permiso para publicar antes del reintento. El formulario aceptó la entrega conjunta de las etapas 10 a 12, revisión e8121c913183da856300728b16c82475945b83a0. Emitió el acuse [BW5FBN](https://erdosproblemaday.com/submission/bw5fbn) y confirmó que está en cola. El enlace corresponde a la dirección indicada para la eventual publicación. Queda pendiente el dictamen.
