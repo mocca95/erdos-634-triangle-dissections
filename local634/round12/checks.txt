@@ -1,0 +1,109 @@
+== stairs/check.py ==
+F1 (10, 1, 3) (7, 33, 37) N 11880 pieces 39 expanded 11880
+F1 (13, 1, 3) (9, 56, 61) N 32760 pieces 54 expanded 0
+F1 (16, 3, 2) (105, 247, 313) N 347776 pieces 24 expanded 0
+F1 (17, 3, 2) (111, 280, 349) N 437920 pieces 24 expanded 0
+F1 (25, 4, 2) (72, 203, 247) N 223300 pieces 29 expanded 0
+F4 (5, 1, 2) (11, 24, 31) N 8260 pieces 18 expanded 8260
+F4 (7, 1, 2) (5, 16, 19) N 3108 pieces 18 expanded 3108
+F4 (17, 2, 2) (24, 95, 109) N 101864 pieces 24 expanded 0
+F4 (31, 3, 2) (195, 952, 1063) N 9630212 pieces 30 expanded 0
+F4 (37, 4, 2) (104, 451, 511) N 2233320 pieces 36 expanded 0
+F4 (43, 4, 2) (120, 611, 679) N 3924008 pieces 36 expanded 0
+F4 (25, 2, 2) (104, 621, 679) N 3903400 pieces 24 expanded 0
+F4 (55, 3, 2) (339, 3016, 3199) N 85498820 pieces 30 expanded 0
+F1 at 2, F4 at 2 by first depth 1-3, F1 at 3 [12169, 12169, 13060, 13064, 3165]
+== stairs/independent.py ==
+Counter({(3, False, 1): 114, (2, False, 1): 101, (2, True, 1): 101, (2, True, 2): 33, (2, True, 3): 11}) 360
+Counter({(2, False, 1): 524, (2, True, 3): 419, (2, True, 1): 133, (3, False, 1): 114, (2, True, 2): 64}) 1254
+== stairs/tile_boundary.py ==
+{(True, 2): (8260, 5, 1), (True, 3): (3108, 7, 1), (True, 1): (195624, 19, 4), (False, 1): (78660, 19, 4)}
+F1 (10, 1, 3) (7, 33, 37) N 11880 pieces 39 expanded 11880
+signed boundaries OK
+F4 (5, 1, 2) (11, 24, 31) N 8260 pieces 18 expanded 8260
+signed boundaries OK
+F4 (7, 1, 2) (5, 16, 19) N 3108 pieces 18 expanded 3108
+signed boundaries OK
+F4 (19, 4, 2) (56, 115, 151) N 195624 pieces 36 expanded 195624
+signed boundaries OK
+F1 (19, 4, 2) (56, 115, 151) N 78660 pieces 29 expanded 78660
+signed boundaries OK
+== iso/check.py ==
+I120 5 polygons 37 tiles 242479850808143012673204579233250
+F1 7 polygons 38 tiles 361170078932214615939590606309145
+I120 7 polygons 39 tiles 475260507583960304839480975297170
+== iso/boundary.py ==
+I120 5 37 242479850808143012673204579233250 signed boundary OK
+F1 7 38 361170078932214615939590606309145 signed boundary OK
+I120 7 39 475260507583960304839480975297170 signed boundary OK
+984 extension checks OK
+== iso/families.py ==
+Primitive records below b = 1000000 [(3, 9058), (4, 81847), (5, 29336)] total 120241
+== decide770.py ==
+1 impossible ()
+112233488256121 impossible ()
+112233488256123 undecided (3, 'I120', 3304565253164512, 1525901731742115, 4276794295943443, 1, 5)
+112233488256125 impossible ()
+336700464768369 undecided (3, 'I120', 3304565253164512, 1525901731742115, 4276794295943443, 3, 5)
+561167441280615 attainable ('I120 at index 3', 5)
+1037207964447886478712789733676464068887393 impossible ()
+1037207964447886478712789733676464068887395 undecided (5, 'I120', 43520606961954091768594086625994665184274432, 12197128018594755319957995354973119471315875, 50731051406419485013365849187702714613825443, 1, 15)
+3111623893343659436138369201029392206662185 undecided (5, 'I120', 43520606961954091768594086625994665184274432, 12197128018594755319957995354973119471315875, 50731051406419485013365849187702714613825443, 3, 15)
+15558119466718297180691846005146961033310925 attainable (5, 'I120', 43520606961954091768594086625994665184274432, 12197128018594755319957995354973119471315875, 50731051406419485013365849187702714613825443, 15, 15)
+F4 and short-first I120 triple-scale decisions checked through index 43
+== iso/arithmetic.py ==
+1 1 False
+3 112233488256123 True
+5 1037207964447886478712789733676464068887395 True
+7 1467994594314024941342752496660437637870151864917372940332633578865311557408415846313 False
+9 125039344289882641091020675489595543884420046285630046554407317605884180936194385847485128794748628978291211475055143632188651584597967803609 False
+11 2239596622559650756578311749726010344602287493522564490686017886428520441533125353644980337285205244262101445833464890691992074517755747867775289554126952536625604162991072741981674046279219635084832602474446611 True
+Only index 3 possible below s5
+== iso/count.py ==
+Alternative parameter total 120241 Counter({4: 81847, 5: 29336, 3: 9058})
+Primitive records below b = 1000000 [(3, 9058), (4, 81847), (5, 29336)] total 120241
+Sets of triples coincide
+== iso/family_boundaries.py ==
+10000 signed boundary checks
+20000 signed boundary checks
+30000 signed boundary checks
+40000 signed boundary checks
+50000 signed boundary checks
+60000 signed boundary checks
+70000 signed boundary checks
+80000 signed boundary checks
+90000 signed boundary checks
+100000 signed boundary checks
+110000 signed boundary checks
+120000 signed boundary checks
+Primitive records below b = 1000000 [(3, 9058), (4, 81847), (5, 29336)] total 120241
+independently validated polygons Counter({4: 84394, 5: 23000, 3: 12847})
+== spectrum/check.py ==
+X 10000000 arithmetic envelope by residue [(2, 876), (10, 761)] extra records 13 unique 13 [('I', 5), ('J', 8)]
+first examples [(1501578, ('I', 29, 2, 3, True)), (1716858, ('J', 29, 2, 3, True)), (2551122, ('I', 19, 2, 3, True)), (3122802, ('J', 19, 2, 3, True))]
+X 1000000000 arithmetic envelope by residue [(2, 13831), (10, 11039)] extra records 256 unique 256 [('I', 130), ('J', 126)]
+first examples [(1501578, ('I', 29, 2, 3, True)), (1716858, ('J', 29, 2, 3, True)), (2551122, ('I', 19, 2, 3, True)), (3122802, ('J', 19, 2, 3, True))]
+X 10000000000 arithmetic envelope by residue [(2, 52293), (10, 40541)] extra records 933 unique 933 [('I', 474), ('J', 459)]
+first examples [(1501578, ('I', 29, 2, 3, True)), (1716858, ('J', 29, 2, 3, True)), (2551122, ('I', 19, 2, 3, True)), (3122802, ('J', 19, 2, 3, True))]
+leading coefficient for 2 0.055561630064251716
+leading coefficient for 10 0.03279776117538229
+extra leading coefficient, truncated after 3999 0.015176571510966016
+== spectrum/independent.py ==
+Records Counter({'I': 10613, 'J': 5337, 'A': 4570, 'S': 3576})
+All Counter({2: 52293, 10: 40541}) multiplicities Counter({1: 91704, 2: 1130})
+Gain 933 Counter({'I': 474, 'J': 459}) multiplicities Counter({1: 933})
+Gain by h [(3, 600), (5, 185), (7, 83), (9, 41), (11, 17), (13, 7)]
+First [1501578, 1716858, 2551122, 3122802]
+2 0.05556163008008582
+10 0.03279776119010009
+K truncated 4000 0.015176589401554752
+K truncated 20000 0.015181963373196902
+== grid/check.py ==
+D, sole m at branch current <=9, sibling pairs 9 [2, 4, 6, 8] [(2, 2), (2, 4), (2, 6), (2, 8), (2, 10), (2, 12), (2, 14), (2, 16), (4, 4), (4, 6), (4, 8), (4, 10), (4, 12), (4, 14), (6, 6), (6, 8), (6, 10), (6, 12), (8, 8), (8, 10)]
+D, sole m at branch current <=9, sibling pairs 10 [] []
+== grid/depth.py ==
+D, minimum total indices for 2 to 5 nested midpoint links 9 [7, 17, 27, 37]
+D, minimum total indices for 2 to 5 nested midpoint links 10 [10, 22, 35, 47]
+== grid/anchors.py ==
+Candidates and passes at D=9,10 1488 422 294
+All checks completed.

@@ -6,6 +6,12 @@ Tony Montero Canete · 26 December 2026
 
 ## Latest results
 
+The [twelfth-stage guide](local634/round12/README.md) proves that scale three suffices for [three ordered targets](local634/round12/stairs/README.md) and gives [three more ranges for I120](local634/round12/iso/families.md). A [37-region dissection](local634/round12/iso/README.md) yields a decision for every odd multiplier below the second eligible index of class 770 except 112233488256123 and 336700464768369. The [counting results](local634/round12/spectrum/README.md) give asymptotics in specified parts of 2 and 10 modulo 16.
+
+At 6859 the [branch restriction](local634/round12/grid/rounding.md) applies to terminal attachments at cyclic distance nine. The [nested attachment bound](local634/round12/grid/depth.md) allows arbitrary depths. A separate [placement test](local634/round12/grid/contacts.md) excludes more of the 76-tile candidates under isolation hypotheses.
+
+## Eleventh stage
+
 The [eleventh-stage guide](local634/round11/README.md) gives a [divisibility criterion for class 770](local634/round11/class770/README.md), excluding every odd multiplier below 112233488256123. It proves [polylogarithmic error in each fixed square class](local634/round11/kernel/remaining.md) and [effective cutoffs in two progressions](local634/round11/kernel/README.md). The [theta frame obstruction](local634/round11/alpha/README.md) and [forced grids at 6859](local634/round11/banks/README.md) treat specific geometric configurations.
 
 ## Tenth stage
