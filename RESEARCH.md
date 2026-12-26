@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round11/README.md) reúne la reducción en la clase 770, las cotas por clase cuadrática, la obstrucción en el marco theta y las rejillas forzadas para 6.859. La [décima etapa](local634/round10/README.md) contiene la corrección del área en ángulo doble. El diario conserva los intentos previos en orden cronológico.
+La [decimotercera etapa](local634/round13/README.md) da una expresión aritmética para todo n, un recuento exacto de las disecciones normalizadas, una cota para los casos finitos, criterios por progresión y nuevas construcciones a 120°. El caso 6.859 y una clasificación manejable por familias y escalas siguen abiertos. La [duodécima etapa](local634/round12/README.md) reúne los últimos resultados específicos para 6.859 y 770. La [décima](local634/round10/README.md) corrige el área en ángulo doble. El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
@@ -376,3 +376,35 @@ El 26 de diciembre de 2026 se publicó la [versión revisada de las etapas 10, 1
 ### Acuse de las etapas 10 a 12
 
 El 26 de diciembre de 2026 se volvió a comprobar la ficha, sin recepción visible de las etapas pendientes. Se verificaron el nombre, el correo y el permiso para publicar antes del reintento. El formulario aceptó la entrega conjunta de las etapas 10 a 12, revisión e8121c913183da856300728b16c82475945b83a0. Emitió el acuse [BW5FBN](https://erdosproblemaday.com/submission/bw5fbn) y confirmó que está en cola. El enlace corresponde a la dirección indicada para la eventual publicación. Queda pendiente el dictamen.
+
+## Decimotercera etapa · 26 de diciembre de 2026 UTC
+
+La [ficha de #634](https://erdosproblemaday.com/problem/634) sigue abierta. En la consulta figuraban los mismos seis resultados parciales y el comentario de Colby J. La nota de diciembre mantiene la distinción entre primos y compuestos. El [enunciado formalizado](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/634.lean) permite variar ambas figuras. La [guía de investigación](https://erdosproblems.ai/wiki/research/leads/congruent_triangle_counts) pide un conjunto o criterio demostrado en los dos sentidos.
+
+### Estrategia para el enunciado entero
+
+El [algoritmo por separadores](https://github.com/DenisUkranian/erdos-634-tilings/blob/d5f1ec7bed4e368297166d347e19590dc2bb9b24/research/2026-12-13/global/SEPARATOR.md) y la [fórmula matricial](https://github.com/DenisUkranian/erdos-634-tilings/blob/d5f1ec7bed4e368297166d347e19590dc2bb9b24/research/2026-12-13/global/POLYNOMIAL.md) de Paliy ya deciden la existencia. La mera existencia de una expresión aritmética fija también se deduce de los [resultados sobre funciones elementales](https://arxiv.org/abs/2505.23787), sin la cota de tamaño buscada. En vez de restringir de nuevo una configuración de 6.859, estudiamos el recuento geométrico exacto para todos los enteros. Una suma directa sobre mapas marcados repetía configuraciones al cambiar las etiquetas, el árbol o los puntos de corte de las costuras.
+
+La [prueba de la biyección](local634/round13/formula/README.md) fija una base de longitud uno con el triángulo encima. El recorrido en profundidad, los bloques mínimos y el desempate de lados iguales solo en las caras negras fijan una palabra de 18n bits. Se prueban las dos implicaciones, también en presencia de reflexiones y uniones en T. Los [lemas angulares](https://github.com/DenisUkranian/erdos-634-tilings/blob/d5f1ec7bed4e368297166d347e19590dc2bb9b24/research/2026-12-13/global/INFINITE.md) de Paliy ya daban las siete relaciones, la lista de 48 ternas, el denominador máximo 33, el ángulo mínimo en rango dos y la cota de dos formas aisladas. La [derivación utilizada aquí](local634/round13/formula/angles.md) permite comprobar cada órbita en 84 pasos y manejar cortes interiores prohibidos.
+
+El criterio es $F(n)+I(n)>0$. Si $I(n)=0$, hay exactamente $F(n)$ configuraciones normalizadas. Si $I(n)>0$, hay un continuo. La [expresión aritmética](local634/round13/formula/packing.md) está especificada por sustituciones, con un número fijo de operaciones y enteros de a lo sumo $2^{18n}(n+1)^{O(1)}$ bits. Usa AND binario. La [cota combinatoria](local634/round13/formula/bound.md) da $F(n)+I(n)<687^n$. El paso de las probabilidades locales al producto exige Hölder por la dependencia entre costuras. Se comprobaron los márgenes de los dos certificados racionales por separado.
+
+El resultado ofrece un criterio aritmético para cualquier entrada. La expresión sigue siendo prohibitiva y no produce una lista sencilla de parámetros geométricos. La clasificación en ese sentido sigue pendiente, igual que el valor para 6.859. Se presenta como resultado parcial y no se reclama prioridad por la decidibilidad.
+
+### Por qué las congruencias no bastan
+
+Los [teoremas por progresiones](local634/round13/progressions/README.md) caracterizan ambas respuestas para $dm^2$ en las progresiones impares. Para infinitos negativos basta mirar los divisores del máximo común divisor del residuo y el módulo. Para infinitos positivos se usan generadores de hasta tres curvas elípticas, de cualquier rango. Con rangos a lo sumo uno también se decide la existencia de algún periodo final. Un punto racional fuera del intervalo geométrico puede aportar todas las condiciones finitas. Descartarlo por su posición real habría perdido esa información.
+
+El [teorema cuantitativo](local634/round13/progressions/many.md) no requiere generadores. Para cada $0<\tau<1/14$ y todo X suficientemente grande hay $\gg_\tau\sqrt X$ enteros libres de cuadrados $d\le X$ congruentes con 6 módulo 16 cuyo primer multiplicador impar admisible está entre $X^\tau$ y $O(d^4)$. Toda progresión impar tiene densidad relativa positiva de respuestas afirmativas, y si el máximo común divisor del residuo y el módulo no supera $X^\tau$ la densidad de negativas también es positiva. Así queda descartado un criterio de periodicidad final para todas esas clases. Se indican los resultados geométricos y de teoría de números utilizados.
+
+### Nuevas escalas constructivas
+
+El [cierre de dos unidades](local634/round13/closure/README.md) modifica la última región de la escalera para $c^2=a^2+ab+b^2$ con $a>b$ coprimos. Combinado con la etapa anterior cubre I120 sin excepciones para razones estrictamente entre uno y 8/7 desde escala tres, hasta 77/40 desde cuatro y hasta 24/11 desde cinco, sin incluir los extremos superiores. Hay intervalos mayores con 15, 2 y 3 omisiones respectivamente. El primero se aplica también a F1. La última sección explica la necesidad de las veinte omisiones en los dos métodos estudiados y prueba límites para ambos. No se descartan otras disecciones.
+
+### Revisión, evidencia y bloqueo
+
+La [guía de reproducción](local634/round13/README.md) enlaza los archivos y los [resultados de los controles](local634/round13/checks.txt). Se contrastaron dos enumeraciones de mapas para una a cuatro piezas, con el mismo verificador final de razones. Las dos dan siete configuraciones normalizadas para tres piezas. Las 11.828 pruebas de raíces en intervalos no vacíos, las operaciones con matrices de ejemplo y las palabras individuales de 160 a 16.200 piezas son controles independientes de partes del procedimiento. No se evaluó la expresión empaquetada completa. Los cálculos de curvas son ejemplos y comprobaciones de identidades. La verificación finita para las nuevas regiones sí es parte de la prueba. Con los mismos generadores de testigos, otra enumeración y reconstrucción verificó 52.931 tableros I120 y 27.684 F1, con 1.459.597 polígonos, y rechazó 2.797 alteraciones deliberadas.
+
+Revisores de IA analizaron por separado la geometría, los indicadores de forma, las operaciones sobre enteros, el recuento ponderado, las progresiones y los cierres. Se precisaron la atribución a Paliy, la orientación de la base, los empates, el dominio de los índices auxiliares, los enlaces al aplanar y la cancelación dirigida de la última arista. No quedaron objeciones abiertas de esas revisiones. No se afirma arbitraje humano ni se recompilaron las formalizaciones externas.
+
+El bloqueo para reducir el coste es contar una sola vez cuando el mismo mapa admite muchos separadores. El siguiente paso concreto es fijar un ciclo separador canónico del mapa enraizado, comprobar si se detecta a partir de los datos de las dos fronteras y conservar los prefijos necesarios para impedir cortes comunes. En la vía constructiva hace falta una nueva terminación que evite la desigualdad $k\ge z^3/(z+1)$, empezando por $(8,7)$ a escala tres.

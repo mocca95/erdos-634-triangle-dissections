@@ -6,6 +6,12 @@ Tony Montero Canete · 26 December 2026
 
 ## Latest results
 
+The [thirteenth-stage guide](local634/round13/README.md) gives an [arithmetic membership criterion and exact count](local634/round13/formula/README.md) for all $n$. The count of normalized dissections, when finite, is [less than $687^n$](local634/round13/formula/bound.md). The [fixed arithmetic expression](local634/round13/formula/packing.md) has exponential bit cost. This leaves the classification by scales and $6859$ unresolved.
+
+[Progression tests](local634/round13/progressions/README.md) give an obstruction to eventual periodicity in [many square classes](local634/round13/progressions/many.md). A [two-unit closing trapezoid](local634/round13/closure/README.md) extends the I120 and F1 constructions at small scales. [Reproduction and scope](local634/round13/README.md#4-reproduction-review-and-open-questions).
+
+## Twelfth stage
+
 The [twelfth-stage guide](local634/round12/README.md) proves that scale three suffices for [three ordered targets](local634/round12/stairs/README.md) and gives [three more ranges for I120](local634/round12/iso/families.md). A [37-region dissection](local634/round12/iso/README.md) yields a decision for every odd multiplier below the second eligible index of class 770 except 112233488256123 and 336700464768369. The [counting results](local634/round12/spectrum/README.md) give asymptotics in specified parts of 2 and 10 modulo 16.
 
 At 6859 the [branch restriction](local634/round12/grid/rounding.md) applies to terminal attachments at cyclic distance nine. The [nested attachment bound](local634/round12/grid/depth.md) allows arbitrary depths. A separate [placement test](local634/round12/grid/contacts.md) excludes more of the 76-tile candidates under isolation hypotheses.
