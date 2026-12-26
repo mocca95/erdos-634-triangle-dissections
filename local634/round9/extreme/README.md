@@ -80,7 +80,7 @@ $$
 $$
 for the occupied indices, which must be an initial segment since zero population forces zero $\rho_k$.
 
-Use doubled area divided by $\sin\delta$ in 19-units. The required value is $1539\sum h_k$. For an upper bound we may pad a shorter bottom to length 72 by adding two opposite horizontal displacements consecutively. Rotate the first axis to $d_0$. With $r_0=8$ the boundary increments, grouped by direction, are then:
+Use doubled area divided by $\sin\delta$ in 19-units. The required value is $1710\sum h_k$. Indeed $|\sin(3\delta)|/\sin\delta=19/81$, so 361 tiles contribute $361\cdot81\cdot90\cdot(19/81)/19^2=1710$. This corrects the normalization used in [the earlier version](https://github.com/mocca95/erdos-634-triangle-dissections/blob/7016cac898d7134e0d0d7d69a29174a58c0f2d56/local634/round9/extreme/README.md). For an upper bound we may pad a shorter bottom to length 72 by adding two opposite horizontal displacements consecutively. Rotate the first axis to $d_0$. With $r_0=8$ the boundary increments, grouped by direction, are then:
 * $72d_0$ for the bottom,
 * for each $k$ with $j=3(k-1)$, the vectors
 $$
@@ -90,7 +90,7 @@ $$
 
 The maximum area for a closed list of increments is achieved by sorting them in angular order. Indeed at a maximizing ordering any two adjacent subchains with displacements $u,v$ must have $[u,v]\ge0$, since interchanging them changes doubled normalized area by $-2[u,v]$. Thus all triples of vertices in cyclic order are weakly counterclockwise. In the noncollinear case each edge supports the convex hull with the other vertices to its left and the hull is traced once. Multiple traversals would reverse some triple. The collinear case has zero area. Hence one may group parallel increments of the same sense for this maximum. Multiple lobes can first be concatenated at a common origin, translating them without area change.
 
-The exact enumeration `caps()` in [check.py](check.py) tries $36,210,462,495,286,91$ lists at lengths 1 through 6. Only $((\rho_1,h_1))=((4,1))$ and $((5,1))$ reach the required area. Both maxima exceed it by **27**. Neither can attain it exactly. Each lobe is a closed walk of unit path steps and one horizontal base. In the rotated coordinates the base is the negative sum of its path displacements. Since $d_{i+1}+d_{i-1}=-(10/9)d_i$, all increments thus have coordinates with odd denominators in the basis $1,\exp(i\delta)$. The same holds for any padding pair. The normalized determinants also have odd denominators, so permutations can change doubled normalized area only by a rational with even numerator over an odd denominator. The difference 27 is impossible.
+The exact enumeration `caps()` in [check.py](check.py) tries $36,210,462,495,286,91$ lists at lengths 1 through 6. The largest difference between a maximum and the required area is $-144$, attained at $((\rho_1,h_1))=((4,1))$ and $((5,1))$. All lists are excluded by area alone.
 
 ## 5. The forced last steps
 
@@ -122,14 +122,14 @@ Rotate the wedge so $q$ becomes $d_0$. Its directed increments grouped by direct
 $$
  (81+9x)d_0,\quad 81d_1,\quad71d_2,\quad-9d_3,\quad-9xd_0.
 $$
-For $x=0,1,2,3$ the angularly sorted maxima of doubled normalized area are $7200,8658,10116,11574$, below $1539\cdot8=12312$. Therefore $x\ge4$. Counting also the run ending at $t$ gives
+For $x=0,1,2,3,4$ the angularly sorted maxima of doubled normalized area are $7200,8658,10116,11574,13032$, below $1710\cdot8=13680$. Therefore $x\ge5$. Counting also the run ending at $t$ gives
 $$
- 9J_{s+1}-1=\#B_{s+1}\ge8+36,\qquad J_{s+1}\ge5.             \tag{2}
+ 9J_{s+1}-1=\#B_{s+1}\ge8+45,\qquad J_{s+1}\ge6.             \tag{2}
 $$
 
 ## 7. A final residue conflict
 
-By (1),(2) the first three indices consume at least 16 of the 19 units. There are at most six indices. With six, $M\le0$ by §5, so $s\le-5$. But then $9J_{s+3}\ge16$ by nonnegativity of the B count, leaving fewer than two units for the last two indices. With five, $s\le-6$ is impossible for the same reason applied to **both** $s+3,s+4$. Thus $s=-5$ or $-4$.
+By (1),(2) the first three indices consume at least 17 of the 19 units. There are exactly five indices. If $s\le-5$, the fourth has $9J_{s+3}\ge17$ by nonnegativity of the B count. This leaves no unit for the fifth. Thus $s=-4$.
 
 The $A_4$ runs on $L$ are isolated on their lines. Indeed the remaining $L$ directions are $B_0,B_3,A_1$, all strictly on the same transverse side relative to $A_4$. There is no other hand for its exponent and the possible exterior exponent $s+6=1$ has length 171 divisible by 9. Thus every $A_4$ run has length divisible by 9.
 

@@ -69,7 +69,7 @@ $$
 $$
 Indeed exposed $b$ edges of the owner occur only at the attachment and contribute at most $b\sum M_j=N$. Every exposed piece of a non-$b$ side faces part of one of the counted $b$ edges on owned blocks.
 
-The tile area is $ebD\sin\delta/2$, by the sine rule or the determinant in [the orientation lists](../../current.md). The plane isoperimetric inequality, also valid for finite polygonal unions, therefore gives
+The tile area is $efb\sin\delta/2\ge ebD\sin\delta/2$ (correcting the earlier equality for double angle), by the sine rule or the determinant in [the orientation lists](../../current.md). The plane isoperimetric inequality, also valid for finite polygonal unions, therefore gives
 $$
  \sqrt{Cz}\le qz+2h_F/b^2,
  \quad z=N/b^3,\quad C=2\pi eD\sin\delta/b^2,\quad q=1+D/b .          \tag{4}

@@ -53,9 +53,9 @@ This union is connected. In fact on any owned interior block two $b$ sides on op
 
 In the chosen units write
 $$
- t_*=9D\sin\delta/2,\quad A=361t_*,\quad P_*=19(19+D).
+ t_*=45\sin\delta,\quad A=361t_*,\quad P_*=19(19+D).
 $$
-Here $2\cos\delta=(19-D)/D$, the target has area $A$ and perimeter $P_*$, and $F$ has area $Mt_*$. We will use the following bounds.
+The area factor here corrects the earlier double-angle expression. It follows from $|\sin(3\delta)|=19\sin\delta/D^2$, which cancels both powers of $D$ in $9D\cdot10D$. The weaker numerical lower bounds used below still hold. Here $2\cos\delta=(19-D)/D$, the target has area $A$ and perimeter $P_*$, and $F$ has area $Mt_*$. We will use the following bounds.
 
 | | All $M$ | $J\ne0$ |
 |---|---:|---:|

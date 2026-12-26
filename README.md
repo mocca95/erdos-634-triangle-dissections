@@ -1,10 +1,16 @@
 # Partial results on Erdős problem 634
 
-Tony Montero Canete · 24 December 2026
+Tony Montero Canete · 26 December 2026
 
 [Problem 634](https://www.erdosproblems.com/634) asks which positive integers can occur as the number of congruent pieces in a dissection of some triangle into triangles. We allow reflections and T-junctions. **The general classification remains open.** These preprints are offered for external review.
 
 ## Latest results
+
+The [tenth-stage guide](local634/round10/README.md) gives [two-term asymptotic formulas](local634/round10/arith/README.md) for distinct attainable counts in the whole progression 6 modulo 16 and in a specified subset of 14 modulo 16. It [quantifies the counts left open by the stated constructions](local634/round10/arith/alpha.md).
+
+At 6859 a realization would need [at least 835 interior T-junctions in theta or 814 in double angle](local634/round10/area/README.md). The [small-terminal bounds](local634/round10/small/README.md) are 919 and 890. [Position constraints](local634/round10/positions/README.md) and [depth bounds](local634/round10/positions/depth.md) restrict the remaining trees. The [area correction](local634/round10/README.md#correction-to-the-preceding-version) strengthens the previous double-angle exclusion.
+
+## Ninth stage
 
 The [ninth-stage guide](local634/round9/README.md) gives a [direct F3 construction](local634/round9/arith/README.md) covering every integral scale at least two and extending the unit bound to about $8v^2$. The [unit bound is sharp for the stated profiles](local634/round9/arith/limit.md). [An infinite sequence of counts](local634/round9/arith/counts.md) has unique primitive parameters under the cited reductions.
 

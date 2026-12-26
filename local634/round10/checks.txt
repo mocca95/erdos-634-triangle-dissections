@@ -1,0 +1,51 @@
+../round8/theta/check.py
+Perimeter constants and directed projections checked for 9 <= e <= 200.
+Junction bounds at 6859 after exterior checks (theta, double): 723 712
+../round9/extreme/check.py
+Path signs and projections verified.
+Cap profiles by number of indices: [(1, 36), (2, 210), (3, 462), (4, 495), (5, 286), (6, 91)]
+Largest maximum minus required doubled area: -144
+Chord bound verified. Wedge maxima: [Fraction(7200, 1), Fraction(8658, 1), Fraction(10116, 1), Fraction(11574, 1), Fraction(13032, 1)]
+../round9/extreme/theta_check.py
+Theta projections verified.
+Theta cap profiles by length: [(1, 36), (2, 210), (3, 462), (4, 495), (5, 286), (6, 91)]
+Theta wedge maximum verified for 0 <= u <= 190.
+../round9/tree/check.py
+D=10 profiles=957440 minimum=80 attaining=358 below 8D=0
+  cost=63 lo=-7 J= 4 1 1 2 1 1 9
+  cost=63 lo=-7 J= 5 1 1 1 1 1 9
+  cost=63 lo=-2 J= 9 1 1 1 1 1 5
+  cost=63 lo=-2 J= 9 1 1 2 1 1 4
+D=9 profiles=957440 minimum=63 attaining=4 below 8D=4
+../round9/tree/transfer_check.py
+Phase recurrence, boundary coefficients, parity and the 38-tile test verified.
+arith/check.py
+Leading multipliers 0.02775229313085236 0.004988424240997239 0.0717015257295499
+X 100000000 F3 primitive records removed by the prime condition 5
+ sector 6 primitive records 1097 square classes 1093 scaled records 6152 repeats 17 distinct candidates 6135 constructed by listed tests 5595
+ unit alpha misses 351 with no alternative record 350
+ sector 14 primitive records 198 square classes 198 scaled records 731 repeats 0 distinct candidates 731 constructed by listed tests 712
+X 10000000000 F3 primitive records removed by the prime condition 46
+ sector 6 primitive records 11065 square classes 11047 scaled records 74266 repeats 186 distinct candidates 74080 constructed by listed tests 69709
+ unit alpha misses 2649 with no alternative record 2645
+ sector 14 primitive records 1947 square classes 1947 scaled records 9546 repeats 0 distinct candidates 9546 constructed by listed tests 9431
+area/check.py
+All 56 corner incidences, rational perimeter bounds and transfer checks passed.
+small/check.py
+Seeds and skeletons 48 176
+Candidates 1488
+Longest bank (multiples of 19D) [(7, 8), (8, 26), (9, 464), (10, 494), (11, 80), (12, 64), (13, 64), (14, 64), (15, 64), (16, 64), (17, 64), (18, 32)]
+D, minimum, multiplicity 9 196 8
+D, minimum, multiplicity 10 214 8
+positions/torus.py
+Numbers of distinct (longest run, DA cost, theta cost) triples: Counter({1: 792, 2: 8, 17: 8, 18: 6, 9: 2, 8: 2})
+Parallel and crossed residue lines (counts by smaller multiplicity): Counter({0: 1344, 1: 144})
+positions/depth.py
+D, cumulative charges from deepest: 9 [199, 362, 525, 691, 863, 1041, 1225, 1415, 1612, 1818, 2034, 2262, 2501, 2751, 3013, 3287, 3573, 3872, 4182, 4505, 4841]
+D, weighted bounds at exponent spans 7..16: 9 [14, 14, 14, 16, 17, 17, 18, 20, 20, 23]
+D, cumulative charges from deepest: 10 [217, 398, 579, 763, 953, 1150, 1353, 1563, 1780, 2006, 2243, 2491, 2751, 3022, 3307, 3605, 3915, 4239, 4576]
+D, weighted bounds at exponent spans 7..16: 10 [11, 11, 11, 13, 13, 13, 14, 14, 15, 17]
+positions/gaps.py
+Minimum reserves (cost, child labels, unit gaps, G): (2258, 5, 2, 56) (2346, 5, 2, 56)
+positions/one_side.py
+Double angle, remaining gap partitions, least second bound: 10 2378

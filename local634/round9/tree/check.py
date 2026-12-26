@@ -12,7 +12,8 @@ def bounds(d):
     pi_floor = Q(3141, 1000)
     sine_squared = 1 - Q(19-d, 2*d)**2
     t = Q(423, 4) if double else Q(126)
-    assert (pi_floor * 9 * d / 2)**2 * sine_squared > t**2
+    assert (19-d)**2 - d**2 in (-19, 19)
+    assert (pi_floor * 45)**2 * sine_squared > t**2
     c = Q(323, 4) if double else Q(97)
     assert 19*d-Q((19+d)**2, 4)+t >= c
     half = Q(19-d, 2*d)

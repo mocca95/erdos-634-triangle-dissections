@@ -57,9 +57,12 @@ def maximum(vectors):
     assert p==(0,0)
     return area # twice area, still in units of sin(delta)
 
+BLOCK = 81*90*abs(det(d[0],d[3]))
+assert BLOCK == 1710 == Q(190*171,19)
+
 def caps():
     counts = Counter()
-    survivors = []
+    gaps = []
     # The incoming supply r is the new bound on rho. Use all remaining
     # supply for axial path steps when no higher index is occupied.
     def gen(r,vs,profile):
@@ -68,8 +71,7 @@ def caps():
             n = sum(h for rho,h in profile)
             m = maximum(vs+[mul(-9*r,d[3*k])])
             counts[k]+=1
-            if m>=1539*n:
-                survivors.append((profile,m-1539*n))
+            gaps.append((m-BLOCK*n,profile))
         if k<6:
             for rho in range(1,r+1):
                 for h in range(1,rho+1):
@@ -77,9 +79,11 @@ def caps():
                     terms=[mul(9*(rho-r),d[3*k]),mul(p,d[3*k+1]),mul(q,d[3*k+2])]
                     gen(rho-h,vs+terms,profile+((rho,h),))
     gen(8,[(72,0)],())
-    assert survivors==[(((4,1),),27),(((5,1),),27)]
+    assert list(counts.values())==[36,210,462,495,286,91]
+    assert max(gaps)[0]==-144
+    assert [p for g,p in gaps if g==-144]==[((4,1),),((5,1),)]
     print('Cap profiles by number of indices:', sorted(counts.items()))
-    print('Nonnegative maximum minus required doubled area:',survivors)
+    print('Largest maximum minus required doubled area:',max(gaps)[0])
 
 def wedge():
     T=[(0,0),(190,0),(0,171)]
@@ -87,10 +91,11 @@ def wedge():
         h=[det(d[i],v) for v in T]
         assert Q(190*171)/(max(h)-min(h))<=171
     bounds=[]
-    for x in range(4):
+    for x in range(5):
         m=maximum([mul(81,d[1]), mul(71,d[2]),mul(-9,d[3]),(81+9*x,0),(-9*x,0)])
-        assert m<1539*8
+        assert m<BLOCK*8
         bounds.append(m)
+    assert bounds==[7200,8658,10116,11574,13032]
     print('Chord bound verified. Wedge maxima:',bounds)
 
 if __name__=='__main__':
