@@ -6,6 +6,10 @@ Tony Montero Canete · 26 December 2026
 
 ## Latest results
 
+The [eleventh-stage guide](local634/round11/README.md) gives a [divisibility criterion for class 770](local634/round11/class770/README.md), excluding every odd multiplier below 112233488256123. It proves [polylogarithmic error in each fixed square class](local634/round11/kernel/remaining.md) and [effective cutoffs in two progressions](local634/round11/kernel/README.md). The [theta frame obstruction](local634/round11/alpha/README.md) and [forced grids at 6859](local634/round11/banks/README.md) treat specific geometric configurations.
+
+## Tenth stage
+
 The [tenth-stage guide](local634/round10/README.md) gives [two-term asymptotic formulas](local634/round10/arith/README.md) for distinct attainable counts in the whole progression 6 modulo 16 and in a specified subset of 14 modulo 16. It [quantifies the counts left open by the stated constructions](local634/round10/arith/alpha.md).
 
 At 6859 a realization would need [at least 835 interior T-junctions in theta or 814 in double angle](local634/round10/area/README.md). The [small-terminal bounds](local634/round10/small/README.md) are 919 and 890. [Position constraints](local634/round10/positions/README.md) and [depth bounds](local634/round10/positions/depth.md) restrict the remaining trees. The [area correction](local634/round10/README.md#correction-to-the-preceding-version) strengthens the previous double-angle exclusion.

@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round10/README.md) reúne los recuentos asintóticos, las nuevas cotas de uniones y profundidad para 6.859, la corrección del área en ángulo doble y las comprobaciones reproducibles. El diario conserva los intentos previos en orden cronológico.
+El [estado más reciente](local634/round11/README.md) reúne la reducción en la clase 770, las cotas por clase cuadrática, la obstrucción en el marco theta y las rejillas forzadas para 6.859. La [décima etapa](local634/round10/README.md) contiene la corrección del área en ángulo doble. El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
@@ -308,3 +308,27 @@ Revisores de IA comprobaron por separado la aritmética, las áreas, las configu
 GitHub confirmó que la [versión de la décima etapa](https://github.com/mocca95/erdos-634-triangle-dissections/blob/30e3097f6ae0f2f8fc9bb753c127a45c765907f7/local634/round10/README.md) es pública y que el identificador de su árbol coincide con la copia local. Un último control independiente revisó el argumento de ángulo doble con 27.110 ordenaciones que superan la primera cota. Tras el filtro de huecos quedan diez particiones y la segunda cota da un mínimo de 2378 frente a las 2354 piezas disponibles.
 
 El 26 de diciembre se intentó enviar la guía y seis enlaces a las demostraciones, con el resumen, la corrección, la firma y la declaración de uso de IA. Se marcó y verificó el consentimiento para publicar. El sitio rechazó la entrada por haber alcanzado su cupo diario. No emitió código de recepción. Se restauró el formulario y se volvió a marcar y verificar la casilla de publicación. Queda pendiente la recepción por el sitio.
+
+## Undécima etapa · 26 de diciembre de 2026 UTC
+
+### Estado y fuentes
+
+Tanto [Erdős Problem a Day](https://erdosproblemaday.com/problem/634) como [teorth](https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml) siguen registrando el problema abierto. No he encontrado una aportación nueva de terceros en la ficha. La [nota de Colby J](https://erdosproblemaday.com/submission/7w52n5) ya distinguía el caso primo de la clasificación general. La última entrega nuestra allí visible es [AERPFQ](https://erdosproblemaday.com/submission/aerpfq). Los últimos cambios públicos consultados en los repositorios de [Paliy](https://github.com/DenisUkranian/erdos-634-tilings/commit/732ed993812d36e71bd32a4890e72dccf09dae18) y [Bonfioli](https://github.com/ElVec1o/erdos634_primes_and_N200/commit/3680042ed966dd9b1ad052950b1e971fb2236e95) son de los días 15 y 9. Un reintento de la décima etapa, firmado y con permiso de publicación marcado y verificado, volvió a recibir el aviso de cupo diario, sin acuse.
+
+### De los recuentos a decisiones por clase
+
+En lugar de estimar cuántos parámetros pasan las construcciones, se fija la parte libre de cuadrados d en N=dm². El [test de Paliy](https://github.com/DenisUkranian/erdos-634-tilings/blob/d5f1ec7bed4e368297166d347e19590dc2bb9b24/research/2026-12-13/global/FIXED.md) es necesario. El [argumento con radicales](local634/round11/kernel/README.md) usa las identidades de grados cuatro y seis y el [abc efectivo](https://github.com/openai/math/blob/d8a83e95f278/lean/OAI/NumberTheory/ABC/Effective/Main.lean) para acotar la última excepción posible cuando d es 6 o 14 módulo 16. Las constantes superan lo que se puede enumerar. Se acota también el [número de pares geométricos](local634/round11/kernel/shapes.md) necesarios para una tabla por cada núcleo no saturado en esas dos progresiones.
+
+En 2 módulo 8 no basta el mismo argumento. La fila I120 y la F4 admiten parámetros de escala uno sin acercarse a una razón degenerada. El cambio de estrategia fue unirlas en la misma curva, usar la condición de subgrupo para los divisores comunes y separar los puntos por alturas. La [cota de candidatos simultáneos](local634/round11/kernel/remaining.md) es independiente de m. Si el rango es a lo sumo uno queda como máximo un candidato I120 o F4 sin construir por ese test. El error para cada d fijo es polilogarítmico por [David y Hirata-Kohno](https://doi.org/10.1515/CRELLE.2009.018), sin utilizar abc.
+
+La primera exploración del descenso descartaba indebidamente una posibilidad local si la coordenada del primer monomio se anulaba módulo el primo. Se sustituyó por las dos cartas de pares primitivos. También fue necesario pasar del módulo 49 al 343 en la curva compañera. El [certificado de rango y generación para 770](local634/round11/class770/README.md) comprueba ambas cartas. El primer índice admisible es 3 y su multiplicador es 112233488256123. Las identidades de divisibilidad dan infinitas decisiones en cada sentido. La [tasa de convergencia](local634/round11/class770/count.md) usa el crecimiento del mínimo común múltiplo y la cota anterior del error geométrico.
+
+### Intentos geométricos y siguientes pasos
+
+Para ese índice 3 fallan simultáneamente las hipótesis de pureza y capacidad de la prueba de franjas de Paliy. Hay una descomposición alternativa de 58686319 lados b y el lado ba admite 665110497019878 copias de c en longitudes. A escala uno queda el problema I120 concreto de la guía. El siguiente paso es estudiar las dos esquinas de base a la vez con las particiones mixtas de las rectas de longitud bc, registrando qué tramos atraviesan la primera diagonal y qué ángulos dejan a ambos lados.
+
+Por otra parte, el [flujo de la frontera del pentágono](local634/round11/alpha/README.md) impide reparar los fallos alfa unitarios reordenando las dos regiones bajo las restricciones indicadas. A 6.859 se reconstruyeron los desplazamientos de las configuraciones locales con sus puntas exteriores. El [filtro de contactos](local634/round11/banks/README.md) descarta 32 de 1488 incluso con hermanos, pero ninguno de los 372 casos de los seis registros ambiguos sólo con ese filtro. Con hijo único y ocho fases aisladas a ambos lados sobreviven como máximo 108 de esos 372 en ángulo doble y 64 en theta. El encaje de un casco por sí solo no decide los contactos del entorno. El siguiente paso es imponer simultáneamente los puntos de inicio de todas las rejillas forzadas y la compatibilidad de los extremos cuando dos bancos exteriores confluyen. No se ha decidido 6.859.
+
+### Revisión y reproducción
+
+Se ejecutó python3 -B local634/round11/replay.py y se guardó [la salida](local634/round11/checks.txt). Las tablas del descenso y las exclusiones por contacto son pruebas finitas. Los barridos de parámetros y los 325 controles de máximo común divisor son regresiones. Revisores de IA comprobaron las pruebas y repitieron de forma independiente el descenso, las alturas, las cifras de encaje y los cálculos del marco. Se corrigieron dos enlaces rotos, se explicitó el paso de inercia en la cota del rango y se distinguió el orden de los índices del de sus multiplicadores. No quedan objeciones abiertas de esa revisión. No se recompilaron las formalizaciones externas ni hubo arbitraje humano.

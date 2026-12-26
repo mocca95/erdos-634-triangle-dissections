@@ -1,0 +1,46 @@
+--- class770 ---
+descent -2310 1778700 initial 32
+mod 128 8 [1, 3, 11, 33, 35, 105, 385, 1155]
+mod 243 4 [1, 3, 385, 1155]
+mod 125 2 [1, 3]
+mod 343 2 [1, 3]
+mod 1331 2 [1, 3]
+descent 4620 -1778700 initial 64
+mod 128 32
+mod 243 16
+mod 125 8 [-66, -11, -3, -2, 1, 6, 22, 33]
+mod 343 4 [-66, -3, 1, 22]
+mod 1331 4 [-66, -3, 1, 22]
+strip test 58686319 11811807 665110497019878 16164186
+1 none bits(s) 1 floor(1000 A/B) 628
+  s,A,B 1 22 35
+3 I bits(s) 47 floor(1000 A/B) 4165
+  s,A,B 112233488256123 6356368716648742 1525901731742115
+5 I bits(s) 140 floor(1000 A/B) 5568
+  s,A,B 1037207964447886478712789733676464068887395 67914862999143602408510077335940904126906182 12197128018594755319957995354973119471315875
+7 none bits(s) 280 floor(1000 A/B) 812
+9 none bits(s) 466 floor(1000 A/B) 451
+11 I bits(s) 699 floor(1000 A/B) 3311
+13 I bits(s) 978 floor(1000 A/B) 8136
+17 none bits(s) 1676 floor(1000 A/B) 290
+19 I bits(s) 2096 floor(1000 A/B) 2746
+23 J+ bits(s) 3074 floor(1000 A/B) 1185
+29 I bits(s) 4888 floor(1000 A/B) 29372
+31 J+ bits(s) 5589 floor(1000 A/B) 1374
+37 I bits(s) 7961 floor(1000 A/B) 113044
+41 none bits(s) 9776 floor(1000 A/B) 6
+43 J? bits(s) 10758 floor(1000 A/B) 1790
+47 J? bits(s) 12853 floor(1000 A/B) 1785
+gcd and scale checks 325
+--- kernel ---
+rank one, small heights [(2, 1), (2, 5)]
+alpha through f = 1000 {'primitive': 304191, 'unit misses': 31971, 'higher misses': 328656}
+plus norm through u = 500 {'primitive': 76115, 'F mod 14': 12678, 'I mod 10': 12678, 'J mod 2': 12668, 'J mod 10': 12682, 'F mod 6': 12672, 'I mod 2': 12672}
+--- alpha ---
+f <= 24: 179 primitive pairs, 77 unit alpha frames realizable by the test, 1932 parameter choices
+--- banks ---
+D, ambiguous subset only, contact count, symmetric m=1..9, asymmetric m=1..9
+9 False 1456 [1158, 1158, 1070, 990, 854, 766, 662, 550, 462] [910, 862, 774, 774, 662, 610, 550, 486, 462]
+9 True 372 [312, 312, 296, 276, 244, 216, 180, 144, 108] [264, 240, 216, 216, 180, 168, 144, 116, 108]
+10 False 1456 [1050, 946, 866, 758, 646, 550, 438, 398, 314] [722, 662, 626, 550, 550, 462, 438, 398, 314]
+10 True 372 [288, 268, 248, 216, 180, 144, 108, 88, 64] [196, 180, 160, 144, 144, 108, 108, 88, 64]
