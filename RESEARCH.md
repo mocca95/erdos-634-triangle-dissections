@@ -1,6 +1,6 @@
 # Erdős 634 · Diario de investigación
 
-El [estado más reciente](local634/round9/README.md) reúne la construcción directa para F3, las restricciones sobre el árbol de componentes para 6.859 y las comprobaciones reproducibles. El diario conserva los intentos previos en orden cronológico.
+El [estado más reciente](local634/round10/README.md) reúne los recuentos asintóticos, las nuevas cotas de uniones y profundidad para 6.859, la corrección del área en ángulo doble y las comprobaciones reproducibles. El diario conserva los intentos previos en orden cronológico.
 
 ## Problema y estado al 23 de diciembre de 2026
 
